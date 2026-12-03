@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 803
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -29,3 +29,4 @@ etapa: empezado
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 803#^parte-4|punto 4]] es el correcto

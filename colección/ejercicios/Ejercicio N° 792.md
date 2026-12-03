@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 792
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -29,3 +29,4 @@ Cual de las siguientes no es una [[ingeniería electrónica/legal/Introducción 
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 792#^parte-1|punto 1]] es el correcto

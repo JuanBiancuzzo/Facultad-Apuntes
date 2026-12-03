@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/evaluacion
 numero: 32
 fecha: 2025-06-25
-descripción: Parcial
+descripción: Parcial - Tema A
 ejercicios:
   - 791
   - 792

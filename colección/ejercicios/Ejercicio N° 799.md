@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 799
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -29,3 +29,4 @@ etapa: empezado
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 799#^parte-3|punto 3]] es el correcto

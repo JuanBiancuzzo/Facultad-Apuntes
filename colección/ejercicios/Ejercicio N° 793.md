@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 793
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -27,5 +27,9 @@ Cual de las siguientes afirmaciones es correcta
 
 > [!ejercicio] ![[colección/ejercicios/Ejercicio N° 793#^parte-4]]
 
+![[ingeniería electrónica/legal/Introducción al derecho/Hecho#^representacion]]
+
+
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 793#^parte-4|punto 4]] es el correcto

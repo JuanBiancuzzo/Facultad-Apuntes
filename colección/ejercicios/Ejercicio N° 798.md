@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 798
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -30,3 +30,4 @@ En una [[ingeniería electrónica/legal/Derecho societario/Sociedad Anónima|Soc
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 798#^parte-2|punto 2]] es el correcto

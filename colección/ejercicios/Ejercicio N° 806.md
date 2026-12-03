@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 806
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -20,3 +20,4 @@ De acuerdo a lo previamente mencionado, ¿Puede un monotributista acceder al ré
 
 # Resultado
 ---
+La respuesta es no

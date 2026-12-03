@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 791
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -31,3 +31,4 @@ La forma republicana de gobierno
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 791#^parte-3|punto 3]] es el correcto

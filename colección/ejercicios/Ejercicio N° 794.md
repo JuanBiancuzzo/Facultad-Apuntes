@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 794
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -41,3 +41,4 @@ La manifestación de la voluntad puede exteriorizarse
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 794#^parte-7|punto 7]] es el correcto

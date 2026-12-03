@@ -4,7 +4,7 @@ tags:
   - colección/ejercicios/ejercicio
   - nota/colección
 numero: 810
-etapa: empezado
+etapa: ampliar
 ---
 # Enunciado
 ---
@@ -30,3 +30,4 @@ etapa: empezado
 
 # Resultado
 ---
+El [[colección/ejercicios/Ejercicio N° 810#^parte-2|punto 2]] es el correcto
